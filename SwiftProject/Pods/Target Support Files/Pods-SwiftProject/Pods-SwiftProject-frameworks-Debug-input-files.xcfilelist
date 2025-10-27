@@ -1,0 +1,18 @@
+${PODS_ROOT}/Target Support Files/Pods-SwiftProject/Pods-SwiftProject-frameworks.sh
+${PODS_ROOT}/CreekSDK/Creek/sbc.framework
+${PODS_ROOT}/CreekSDK/Creek/App.framework
+${PODS_ROOT}/CreekSDK/Creek/creek_blue_manage.framework
+${PODS_ROOT}/CreekSDK/Creek/flutter_blue_plus.framework
+${PODS_ROOT}/CreekSDK/Creek/Flutter.framework
+${PODS_ROOT}/CreekSDK/Creek/sqflite.framework
+${PODS_ROOT}/CreekSDK/Creek/Protobuf.framework
+${PODS_ROOT}/CreekSDK/Creek/shared_preferences_foundation.framework
+${PODS_ROOT}/CreekSDK/Creek/FMDB.framework
+${PODS_ROOT}/CreekSDK/Creek/actres.framework
+${PODS_ROOT}/CreekSDK/Creek/image_clipper.framework
+${PODS_ROOT}/CreekSDK/Creek/lz4.framework
+${PODS_ROOT}/CreekSDK/Creek/ActResSdk.framework
+${PODS_ROOT}/CreekSDK/Creek/flutter_contacts.framework
+${PODS_ROOT}/CreekSDK/Creek/path_provider_foundation.framework
+${BUILT_PRODUCTS_DIR}/CreekSDK/CreekSDK.framework
+${BUILT_PRODUCTS_DIR}/SwiftProtobuf/SwiftProtobuf.framework

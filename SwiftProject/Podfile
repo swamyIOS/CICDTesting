@@ -1,0 +1,25 @@
+# Uncomment the next line to define a global platform for your project
+# platform :ios, '9.0'
+
+target 'SwiftProject' do
+
+ 
+  # Comment the next line if you don't want to use dynamic frameworks
+  use_frameworks!
+  TITAN_CREEK_SDK = {
+    :git => 'https://github.com/creekwearable/CreekSDK.git',
+    :tag => '0.1.27'
+  }
+
+  pod 'CreekSDK', TITAN_CREEK_SDK
+
+  target 'Creek' do
+    project 'Reflex/Frameworks/titan-ios-app-core/Creek/Creek'
+    pod 'CreekSDK',            TITAN_CREEK_SDK
+    pod 'Protobuf', '~> 3.27.2'
+    pod 'ZIPFoundation', '0.9.11'
+    pod 'realtek-ios-sdk',     TITAN_REALTECH_SDK
+    #appLevelPods
+  end
+
+end

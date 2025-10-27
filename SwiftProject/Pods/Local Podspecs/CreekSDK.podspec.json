@@ -1,0 +1,58 @@
+{
+  "name": "CreekSDK",
+  "version": "0.1.27",
+  "summary": "A short description of CreekSDK.",
+  "description": "TODO: Add long description of the pod here.",
+  "homepage": "https://github.com/creekwearable/CreekSDK",
+  "license": {
+    "type": "MIT",
+    "file": "LICENSE"
+  },
+  "authors": {
+    "bean": "huy_1714@126.com"
+  },
+  "source": {
+    "git": "https://github.com/creekwearable/CreekSDK.git",
+    "tag": "0.1.27"
+  },
+  "platforms": {
+    "ios": "12.0"
+  },
+  "swift_versions": [
+    "5.0"
+  ],
+  "source_files": "CreekSDK/Classes/**/*",
+  "vendored_frameworks": [
+    "Creek/sbc.framework",
+    "Creek/App.framework",
+    "Creek/creek_blue_manage.framework",
+    "Creek/flutter_blue_plus.framework",
+    "Creek/Flutter.framework",
+    "Creek/sqflite.framework",
+    "Creek/permission_handler_apple.framework",
+    "Creek/Protobuf.framework",
+    "Creek/shared_preferences_foundation.framework",
+    "Creek/FMDB.framework",
+    "Creek/FlutterPluginRegistrant.framework",
+    "Creek/actres.framework",
+    "Creek/image_clipper.framework",
+    "Creek/lz4.framework",
+    "Creek/ActResSdk.framework",
+    "Creek/flutter_contacts.framework",
+    "Creek/path_provider_foundation.framework"
+  ],
+  "pod_target_xcconfig": {
+    "VALID_ARCHS": "x86_64 armv7 arm64"
+  },
+  "resource_bundles": {
+    "permission_handler_apple_privacy": [
+      "Resources/PrivacyInfo.xcprivacy"
+    ]
+  },
+  "dependencies": {
+    "SwiftProtobuf": [
+      "~> 1.25.2"
+    ]
+  },
+  "swift_version": "5.0"
+}

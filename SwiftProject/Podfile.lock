@@ -1,0 +1,29 @@
+PODS:
+  - CreekSDK (0.1.27):
+    - SwiftProtobuf (~> 1.25.2)
+  - SwiftProtobuf (1.25.2)
+
+DEPENDENCIES:
+  - CreekSDK (from `https://github.com/creekwearable/CreekSDK.git`, tag `0.1.27`)
+
+SPEC REPOS:
+  trunk:
+    - SwiftProtobuf
+
+EXTERNAL SOURCES:
+  CreekSDK:
+    :git: https://github.com/creekwearable/CreekSDK.git
+    :tag: 0.1.27
+
+CHECKOUT OPTIONS:
+  CreekSDK:
+    :git: https://github.com/creekwearable/CreekSDK.git
+    :tag: 0.1.27
+
+SPEC CHECKSUMS:
+  CreekSDK: c96b67e23d0200dd864828bce5c927bb4c63e32d
+  SwiftProtobuf: 407a385e97fd206c4fbe880cc84123989167e0d1
+
+PODFILE CHECKSUM: 5a0f661b40d6efd30816295c2a6f16f8d12f7822
+
+COCOAPODS: 1.16.2
